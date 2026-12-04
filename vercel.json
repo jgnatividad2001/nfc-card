@@ -1,7 +1,7 @@
 {
   "redirects": [
     { "source": "/q/a1x9k", "destination": "/vcf/Estrella%20Brimon/contact.vcf", "permanent": false},
-    { "source": "/c/:name", "destination": "/vcf/:name/contact.vcf", "permanent": false }
+    { "source": "/q/b7m2p", "destination": "/vcf/sample1/contact.vcf", "permanent": false}
   ],
   "headers": [
     {

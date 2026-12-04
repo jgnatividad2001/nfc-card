@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:sample
+N:sample;;;
+TEL;TYPE=CELL:+6399sample
+EMAIL;TYPE=INTERNET,WORK:sample@gmail.com
+TITLE:Real Estate Agent
+NOTE:WhatsApp: +639sample\nFacebook: https://www.facebook.com/esample
+END:VCARD
