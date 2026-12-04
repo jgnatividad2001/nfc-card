@@ -5,6 +5,8 @@ N:Brimon;Estrella;;;
 TEL;TYPE=CELL:+639977284320
 EMAIL:brimonestrella@gmail.com
 TITLE:Real Estate Agent
-URL:https://wa.me/639977284320
-URL:https://www.facebook.com/estrella.brimon
+item1.URL:https://wa.me/639977284320
+item1.X-ABLabel:WhatsApp
+item2.URL:https://www.facebook.com/estrella.brimon
+item2.X-ABLabel:Facebook
 END:VCARD
