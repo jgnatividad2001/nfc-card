@@ -2,8 +2,8 @@
   "redirects": [
     { "source": "/q/a1x9k", "destination": "/vcf/Estrella%20Brimon/contact.vcf", "permanent": false },
     { "source": "/q/b7m2p", "destination": "/vcf/sample1/contact.vcf", "permanent": false },
-    { "source": "/go/stand01", "destination": "https://my-portfolio-indol-one-44.vercel.app/", "permanent": false },
-    { "source": "/go/stand02", "destination": "https://my-portfolio-indol-one-44.vercel.app/", "permanent": false }
+    { "source": "/go/stand01", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false },
+    { "source": "/go/stand02", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false }
   ],
   "headers": [
     {
