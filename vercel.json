@@ -4,7 +4,8 @@
     { "source": "/q/b7m2p", "destination": "/vcf/sample1/contact.vcf", "permanent": false },
     { "source": "/q/c8n3t", "destination": "/vcf/sample2/contact.vcf", "permanent": false },
     { "source": "/q/d4k7w", "destination": "/vcf/sample3/contact.vcf", "permanent": false },
-
+    { "source": "/q/e5r2y", "destination": "/vcf/sample4/contact.vcf", "permanent": false },
+    
     { "source": "/go/stand01", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false },
     { "source": "/go/stand02", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false },
     { "source": "/go/stand03", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false },
