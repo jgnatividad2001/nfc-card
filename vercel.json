@@ -13,8 +13,7 @@
     { "source": "/go/fb01", "destination": "https://www.facebook.com/share/1GzD5Vq48F/", "permanent": false },
     { "source": "/go/fb02", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false },
     
-    { "source": "/go/gmap01", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false },
-    { "source": "/go/gmap02", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false },
+    { "source": "/go/gmap01", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false }
   ],
   "headers": [
     {
