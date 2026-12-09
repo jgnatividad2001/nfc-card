@@ -5,7 +5,9 @@
     { "source": "/q/c8n3t", "destination": "/vcf/sample2/contact.vcf", "permanent": false },
     { "source": "/q/d4k7w", "destination": "/vcf/sample3/contact.vcf", "permanent": false },
     { "source": "/q/e5r2y", "destination": "/vcf/sample4/contact.vcf", "permanent": false },
-    
+    { "source": "/q/67dtm", "destination": "/vcf/sample5/contact.vcf", "permanent": false },
+    { "source": "/q/8sdzu", "destination": "/vcf/sample6/contact.vcf", "permanent": false },
+
     { "source": "/go/stand01", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false },
     { "source": "/go/stand02", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false },
     { "source": "/go/stand03", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false },
@@ -13,7 +15,7 @@
 
     { "source": "/go/fb01", "destination": "https://www.facebook.com/share/1GzD5Vq48F/", "permanent": false },
     { "source": "/go/fb02", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false },
-    
+
     { "source": "/go/gmap01", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false }
   ],
   "headers": [
