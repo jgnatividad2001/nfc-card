@@ -10,7 +10,7 @@
 
     { "source": "/go/stand01", "destination": "https://search.google.com/local/writereview?placeid=ChIJSxOvn0HVlzMRPTD0zhyCexY", "permanent": false },
     { "source": "/go/stand02", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false },
-    { "source": "/go/stand03", "destination": "https://search.google.com/local/writereview?placeid=ChIJHS0JJgB_vTMR4W2fLOTcOqU", "permanent": false },
+    { "source": "/go/stand03", "destination": "https://search.google.com/local/writereview?placeid=ChIJL4c1TADVlzMRQLIbQV1o0hs", "permanent": false },
     { "source": "/go/stand04", "destination": "https://nfc-card-liard.vercel.app/", "permanent": false },
 
     { "source": "/go/fb01", "destination": "https://www.facebook.com/share/1GzD5Vq48F/", "permanent": false },
